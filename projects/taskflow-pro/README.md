@@ -1,18 +1,6 @@
-# React + TypeScript project
+# TaskFlow Pro
 
-Standalone Vite application in Pratik's portfolio repository.
+A productivity workspace concept with a Kanban board, task creation, task filters and project progress.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Production build
-
-```bash
-npm run build
-```
-
-Author: Pratik
+Stack: React, TypeScript, Vite, Lucide.
+Run: `npm install` then `npm run dev`.

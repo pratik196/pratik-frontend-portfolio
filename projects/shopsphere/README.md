@@ -1,18 +1,6 @@
-# React + TypeScript project
+# ShopSphere
 
-Standalone Vite application in Pratik's portfolio repository.
+A minimalist e-commerce storefront concept with category filtering, product search, favorites and an interactive cart counter.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Production build
-
-```bash
-npm run build
-```
-
-Author: Pratik
+Stack: React, TypeScript, Vite, Lucide.
+Run: `npm install` then `npm run dev`.

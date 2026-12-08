@@ -1,18 +1,6 @@
-# React + TypeScript project
+# Nexora Analytics
 
-Standalone Vite application in Pratik's portfolio repository.
+A dark SaaS analytics dashboard concept with KPI cards, revenue visualization, acquisition channels and recent customer activity.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Production build
-
-```bash
-npm run build
-```
-
-Author: Pratik
+Stack: React, TypeScript, Vite, Recharts, Lucide.
+Run: `npm install` then `npm run dev`.

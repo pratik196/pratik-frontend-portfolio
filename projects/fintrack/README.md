@@ -1,18 +1,6 @@
-# React + TypeScript project
+# FinTrack
 
-Standalone Vite application in Pratik's portfolio repository.
+A personal finance dashboard concept with balance summary, cash-flow visualization, budget progress and recent transactions.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Production build
-
-```bash
-npm run build
-```
-
-Author: Pratik
+Stack: React, TypeScript, Vite, Recharts, Lucide.
+Run: `npm install` then `npm run dev`.

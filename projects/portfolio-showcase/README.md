@@ -1,18 +1,6 @@
-# React + TypeScript project
+# Portfolio Showcase
 
-Standalone Vite application in Pratik's portfolio repository.
+A combined portfolio landing page that introduces all five project concepts and links to their source folders.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Production build
-
-```bash
-npm run build
-```
-
-Author: Pratik
+Stack: React, TypeScript, Vite.
+Run: `npm install` then `npm run dev`.

@@ -1,18 +1,6 @@
-# React + TypeScript project
+# AI Chat Studio
 
-Standalone Vite application in Pratik's portfolio repository.
+A futuristic AI chat workspace concept with conversation history, suggested prompts and a responsive message composer. Responses are demo content, not connected to an AI API.
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-## Production build
-
-```bash
-npm run build
-```
-
-Author: Pratik
+Stack: React, TypeScript, Vite, Lucide.
+Run: `npm install` then `npm run dev`.
