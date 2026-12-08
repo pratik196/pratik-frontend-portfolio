@@ -1,7 +1,18 @@
-# Portfolio Showcase
+# React + TypeScript project
 
-Combined showcase workspace for the five project concepts.
+Standalone Vite application in Pratik's portfolio repository.
 
-Planned stack: React, TypeScript, Vite.
+## Run locally
 
-Status: workspace created; full application source and build validation pending.
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+```
+
+Author: Pratik

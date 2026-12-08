@@ -1,7 +1,18 @@
-# AI Chat Studio
+# React + TypeScript project
 
-Futuristic AI chat interface concept.
+Standalone Vite application in Pratik's portfolio repository.
 
-Planned stack: React, TypeScript, Vite, CSS.
+## Run locally
 
-Status: project workspace created; source and build validation pending.
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+```
+
+Author: Pratik
